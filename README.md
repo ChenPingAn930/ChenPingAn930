@@ -60,4 +60,4 @@ $ ./now.sh
 
 ## 联系我 · Let's Talk
 
-[![Gitee](https://img.shields.io/badge/Gitee-h2arry--potter-161B22?style=flat-square&logo=gitee&logoColor=F85149)](https://gitee.com/h2arry-potter) [![Blog](https://img.shields.io/badge/Blog-example.com-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://example.com) [![Email](https://img.shields.io/badge/Email-3314135916%40qq.com-161B22?style=flat-square&logo=tencentqq&logoColor=3FB950)](mailto:3314135916@qq.com)
+[![Gitee](https://img.shields.io/badge/Gitee-h2arry--potter-161B22?style=flat-square&logo=gitee&logoColor=F85149)](https://gitee.com/h2arry-potter) [![Email](https://img.shields.io/badge/Email-3314135916%40qq.com-161B22?style=flat-square&logo=tencentqq&logoColor=3FB950)](mailto:3314135916@qq.com)
