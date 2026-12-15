@@ -29,9 +29,7 @@ $ ./now.sh
 | 项目 | 是什么 | 技术点 | 仓库 |
 | --- | --- | --- | --- |
 | **CorePulse** | 维修知识库 × LLM 智能诊断桌面应用 | 多模块 Spring Boot、RAG 知识检索、LLM Function Calling 驱动 Java 诊断工具后端 | [core-pulse](https://github.com/ChenPingAn930/core-pulse) · [CorePulse-](https://github.com/ChenPingAn930/CorePulse-) |
-| **书海** | 公版古典小说阅读站：106 部 · 6127 章 · 约 3328 万字 | Spring Boot 3.4、Spring AI 1.0（`@Tool` 函数调用）、SSE 流式输出、LLM 总结降级、Vue 3 | 可申请查看源码 |
 | **羽毛球搭子** | 找球友平台，单体 + 微服务双版本 | Spring Boot、Spring Cloud 微服务拆分，可对比拆分前后 | [badminton_partner](https://github.com/ChenPingAn930/badminton_partner) |
-| **云亭花店** | 毕业设计：微信小程序购物系统 | 微信小程序 | 小程序 · 毕设项目 |
 
 ---
 
